@@ -1,0 +1,58 @@
+baseURL = "https://yourname.github.io/"
+locale = "zh-cn"
+title = "思想札记"
+theme = "hugo-xmin"
+
+hasCJKLanguage = true
+summaryLength = 120
+enableRobotsTXT = true
+
+[permalinks]
+  posts = "/posts/:year/:month/:slug/"
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[markup]
+  [markup.highlight]
+    style = "bw"
+    noClasses = false
+    lineNos = false
+
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = false
+
+[caches]
+  [caches.images]
+    dir = ":cacheDir/images"
+
+[params]
+  description = "深度思考、技术笔记与逻辑推导"
+  footer = "© 思想札记"
+
+[[menu.main]]
+  name = "首页"
+  url = "/"
+  weight = 1
+
+[[menu.main]]
+  name = "归档"
+  url = "/posts/"
+  weight = 2
+
+[[menu.main]]
+  name = "分类"
+  url = "/categories/"
+  weight = 3
+
+[[menu.main]]
+  name = "标签"
+  url = "/tags/"
+  weight = 4
+
+[[menu.main]]
+  name = "关于"
+  url = "/about/"
+  weight = 5
